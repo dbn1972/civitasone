@@ -1,0 +1,326 @@
+[
+  {
+    "lgd_state_code": 1,
+    "version": 3,
+    "name": "Jammu And Kashmir",
+    "name_local": "JAMMU AND KASHMIR",
+    "census_2001_code": 1,
+    "census_2011_code": 1,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 2,
+    "version": 1,
+    "name": "Himachal Pradesh",
+    "name_local": "HIMACHAL PRADESH",
+    "census_2001_code": 2,
+    "census_2011_code": 2,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 3,
+    "version": 1,
+    "name": "Punjab",
+    "name_local": "PUNJAB",
+    "census_2001_code": 3,
+    "census_2011_code": 3,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 4,
+    "version": 1,
+    "name": "Chandigarh",
+    "name_local": "CHANDIGARH",
+    "census_2001_code": 4,
+    "census_2011_code": 4,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 5,
+    "version": 1,
+    "name": "Uttarakhand",
+    "name_local": "UTTARAKHAND",
+    "census_2001_code": 5,
+    "census_2011_code": 5,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 6,
+    "version": 1,
+    "name": "Haryana",
+    "name_local": "HARYANA",
+    "census_2001_code": 6,
+    "census_2011_code": 6,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 7,
+    "version": 1,
+    "name": "Delhi",
+    "name_local": "DELHI",
+    "census_2001_code": 7,
+    "census_2011_code": 7,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 8,
+    "version": 1,
+    "name": "Rajasthan",
+    "name_local": "RAJASTHAN",
+    "census_2001_code": 8,
+    "census_2011_code": 8,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 9,
+    "version": 1,
+    "name": "Uttar Pradesh",
+    "name_local": "UTTAR PRADESH",
+    "census_2001_code": 9,
+    "census_2011_code": 9,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 10,
+    "version": 1,
+    "name": "Bihar",
+    "name_local": "BIHAR",
+    "census_2001_code": 10,
+    "census_2011_code": 10,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 11,
+    "version": 1,
+    "name": "Sikkim",
+    "name_local": "SIKKIM",
+    "census_2001_code": 11,
+    "census_2011_code": 11,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 12,
+    "version": 1,
+    "name": "Arunachal Pradesh",
+    "name_local": "ARUNACHAL PRADESH",
+    "census_2001_code": 12,
+    "census_2011_code": 12,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 13,
+    "version": 1,
+    "name": "Nagaland",
+    "name_local": "NAGALAND",
+    "census_2001_code": 13,
+    "census_2011_code": 13,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 14,
+    "version": 1,
+    "name": "Manipur",
+    "name_local": "MANIPUR",
+    "census_2001_code": 14,
+    "census_2011_code": 14,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 15,
+    "version": 1,
+    "name": "Mizoram",
+    "name_local": "MIZORAM",
+    "census_2001_code": 15,
+    "census_2011_code": 15,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 16,
+    "version": 1,
+    "name": "Tripura",
+    "name_local": "TRIPURA",
+    "census_2001_code": 16,
+    "census_2011_code": 16,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 17,
+    "version": 1,
+    "name": "Meghalaya",
+    "name_local": "MEGHALAYA",
+    "census_2001_code": 17,
+    "census_2011_code": 17,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 18,
+    "version": 1,
+    "name": "Assam",
+    "name_local": "ASSAM",
+    "census_2001_code": 18,
+    "census_2011_code": 18,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 19,
+    "version": 1,
+    "name": "West Bengal",
+    "name_local": "WEST BENGAL",
+    "census_2001_code": 19,
+    "census_2011_code": 19,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 20,
+    "version": 1,
+    "name": "Jharkhand",
+    "name_local": "JHARKHAND",
+    "census_2001_code": 20,
+    "census_2011_code": 20,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 21,
+    "version": 1,
+    "name": "Odisha",
+    "name_local": "ODISHA",
+    "census_2001_code": 21,
+    "census_2011_code": 21,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 22,
+    "version": 1,
+    "name": "Chhattisgarh",
+    "name_local": "CHHATTISGARH",
+    "census_2001_code": 22,
+    "census_2011_code": 22,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 23,
+    "version": 1,
+    "name": "Madhya Pradesh",
+    "name_local": "MADHYA PRADESH",
+    "census_2001_code": 23,
+    "census_2011_code": 23,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 24,
+    "version": 1,
+    "name": "Gujarat",
+    "name_local": "GUJARAT",
+    "census_2001_code": 24,
+    "census_2011_code": 24,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 27,
+    "version": 1,
+    "name": "Maharashtra",
+    "name_local": "MAHARASHTRA",
+    "census_2001_code": 27,
+    "census_2011_code": 27,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 28,
+    "version": 2,
+    "name": "Andhra Pradesh",
+    "name_local": "ANDHRA PRADESH",
+    "census_2001_code": 28,
+    "census_2011_code": 28,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 29,
+    "version": 1,
+    "name": "Karnataka",
+    "name_local": "KARNATAKA",
+    "census_2001_code": 29,
+    "census_2011_code": 29,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 30,
+    "version": 1,
+    "name": "Goa",
+    "name_local": "GOA",
+    "census_2001_code": 30,
+    "census_2011_code": 30,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 31,
+    "version": 1,
+    "name": "Lakshadweep",
+    "name_local": "LAKSHADWEEP",
+    "census_2001_code": 31,
+    "census_2011_code": 31,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 32,
+    "version": 1,
+    "name": "Kerala",
+    "name_local": "KERALA",
+    "census_2001_code": 32,
+    "census_2011_code": 32,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 33,
+    "version": 1,
+    "name": "Tamil Nadu",
+    "name_local": "TAMIL NADU",
+    "census_2001_code": 33,
+    "census_2011_code": 33,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 34,
+    "version": 1,
+    "name": "Puducherry",
+    "name_local": "PUDUCHERRY",
+    "census_2001_code": 34,
+    "census_2011_code": 34,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 35,
+    "version": 1,
+    "name": "Andaman And Nicobar Islands",
+    "name_local": "ANDAMAN AND NICOBAR ISLANDS",
+    "census_2001_code": 35,
+    "census_2011_code": 35,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 36,
+    "version": 1,
+    "name": "Telangana",
+    "name_local": "TELANGANA",
+    "census_2001_code": null,
+    "census_2011_code": 0,
+    "type": "STATE"
+  },
+  {
+    "lgd_state_code": 37,
+    "version": 1,
+    "name": "Ladakh",
+    "name_local": "LADAKH",
+    "census_2001_code": null,
+    "census_2011_code": 0,
+    "type": "UT"
+  },
+  {
+    "lgd_state_code": 38,
+    "version": 1,
+    "name": "The Dadra And Nagar Haveli And Daman And Diu",
+    "name_local": "THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+    "census_2001_code": 38,
+    "census_2011_code": 38,
+    "type": "UT"
+  }
+]

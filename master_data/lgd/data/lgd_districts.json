@@ -1,0 +1,5343 @@
+[
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 1,
+    "name": "Anantnag",
+    "census_2001_code": 6,
+    "census_2011_code": 14
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 2,
+    "name": "Budgam",
+    "census_2001_code": 4,
+    "census_2011_code": 2
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 3,
+    "name": "Baramulla",
+    "census_2001_code": 2,
+    "census_2011_code": 8
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 4,
+    "name": "Doda",
+    "census_2001_code": 9,
+    "census_2011_code": 16
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 5,
+    "name": "Jammu",
+    "census_2001_code": 13,
+    "census_2011_code": 21
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 7,
+    "name": "Kathua",
+    "census_2001_code": 14,
+    "census_2011_code": 7
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 8,
+    "name": "Kupwara",
+    "census_2001_code": 1,
+    "census_2011_code": 1
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 10,
+    "name": "Poonch",
+    "census_2001_code": 11,
+    "census_2011_code": 5
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 11,
+    "name": "Pulwama",
+    "census_2001_code": 5,
+    "census_2011_code": 12
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 12,
+    "name": "Rajouri",
+    "census_2001_code": 12,
+    "census_2011_code": 6
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 13,
+    "name": "Srinagar",
+    "census_2001_code": 3,
+    "census_2011_code": 10
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 14,
+    "name": "Udhampur",
+    "census_2001_code": 10,
+    "census_2011_code": 19
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 620,
+    "name": "Kishtwar",
+    "census_2001_code": 9,
+    "census_2011_code": 18
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 621,
+    "name": "Ramban",
+    "census_2001_code": 9,
+    "census_2011_code": 17
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 622,
+    "name": "Kulgam",
+    "census_2001_code": null,
+    "census_2011_code": 15
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 623,
+    "name": "Bandipora",
+    "census_2001_code": null,
+    "census_2011_code": 9
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 624,
+    "name": "Samba",
+    "census_2001_code": null,
+    "census_2011_code": 22
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 625,
+    "name": "Shopian",
+    "census_2001_code": null,
+    "census_2011_code": 13
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 626,
+    "name": "Ganderbal",
+    "census_2001_code": null,
+    "census_2011_code": 11
+  },
+  {
+    "lgd_state_code": 1,
+    "lgd_district_code": 627,
+    "name": "Reasi",
+    "census_2001_code": null,
+    "census_2011_code": 20
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 15,
+    "name": "Bilaspur",
+    "census_2001_code": 8,
+    "census_2011_code": 30
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 16,
+    "name": "Chamba",
+    "census_2001_code": 1,
+    "census_2011_code": 23
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 17,
+    "name": "Hamirpur",
+    "census_2001_code": 6,
+    "census_2011_code": 28
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 18,
+    "name": "Kangra",
+    "census_2001_code": 2,
+    "census_2011_code": 24
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 19,
+    "name": "Kinnaur",
+    "census_2001_code": 12,
+    "census_2011_code": 34
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 20,
+    "name": "Kullu",
+    "census_2001_code": 4,
+    "census_2011_code": 26
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 21,
+    "name": "Lahul And Spiti",
+    "census_2001_code": 3,
+    "census_2011_code": 25
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 22,
+    "name": "Mandi",
+    "census_2001_code": 5,
+    "census_2011_code": 27
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 23,
+    "name": "Shimla",
+    "census_2001_code": 11,
+    "census_2011_code": 33
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 24,
+    "name": "Sirmaur",
+    "census_2001_code": 10,
+    "census_2011_code": 32
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 25,
+    "name": "Solan",
+    "census_2001_code": 9,
+    "census_2011_code": 31
+  },
+  {
+    "lgd_state_code": 2,
+    "lgd_district_code": 26,
+    "name": "Una",
+    "census_2001_code": 7,
+    "census_2011_code": 29
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 27,
+    "name": "Amritsar",
+    "census_2001_code": 2,
+    "census_2011_code": 49
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 28,
+    "name": "Bathinda",
+    "census_2001_code": 14,
+    "census_2011_code": 46
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 29,
+    "name": "Faridkot",
+    "census_2001_code": 13,
+    "census_2011_code": 45
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 30,
+    "name": "Fatehgarh Sahib",
+    "census_2001_code": 8,
+    "census_2011_code": 40
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 31,
+    "name": "Ferozepur",
+    "census_2001_code": 11,
+    "census_2011_code": 43
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 32,
+    "name": "Gurdaspur",
+    "census_2001_code": 1,
+    "census_2011_code": 35
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 33,
+    "name": "Hoshiarpur",
+    "census_2001_code": 5,
+    "census_2011_code": 38
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 34,
+    "name": "Jalandhar",
+    "census_2001_code": 4,
+    "census_2011_code": 37
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 35,
+    "name": "Kapurthala",
+    "census_2001_code": 3,
+    "census_2011_code": 36
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 36,
+    "name": "Ludhiana",
+    "census_2001_code": 9,
+    "census_2011_code": 41
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 37,
+    "name": "Mansa",
+    "census_2001_code": 15,
+    "census_2011_code": 47
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 38,
+    "name": "Moga",
+    "census_2001_code": 10,
+    "census_2011_code": 42
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 39,
+    "name": "Sri Muktsar Sahib",
+    "census_2001_code": 12,
+    "census_2011_code": 44
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 40,
+    "name": "Shahid Bhagat Singh Nagar",
+    "census_2001_code": 6,
+    "census_2011_code": 39
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 41,
+    "name": "Patiala",
+    "census_2001_code": 17,
+    "census_2011_code": 48
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 42,
+    "name": "Rupnagar",
+    "census_2001_code": 7,
+    "census_2011_code": 51
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 43,
+    "name": "Sangrur",
+    "census_2001_code": 16,
+    "census_2011_code": 53
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 605,
+    "name": "Barnala",
+    "census_2001_code": null,
+    "census_2011_code": 54
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 608,
+    "name": "S.a.s Nagar",
+    "census_2001_code": null,
+    "census_2011_code": 52
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 609,
+    "name": "Tarn Taran",
+    "census_2001_code": null,
+    "census_2011_code": 50
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 651,
+    "name": "Fazilka",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 662,
+    "name": "Pathankot",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 3,
+    "lgd_district_code": 737,
+    "name": "Malerkotla",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 4,
+    "lgd_district_code": 44,
+    "name": "Chandigarh",
+    "census_2001_code": 1,
+    "census_2011_code": 55
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 45,
+    "name": "Almora",
+    "census_2001_code": 9,
+    "census_2011_code": 64
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 46,
+    "name": "Bageshwar",
+    "census_2001_code": 8,
+    "census_2011_code": 63
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 47,
+    "name": "Chamoli",
+    "census_2001_code": 2,
+    "census_2011_code": 57
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 48,
+    "name": "Champawat",
+    "census_2001_code": 10,
+    "census_2011_code": 65
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 49,
+    "name": "Dehradun",
+    "census_2001_code": 5,
+    "census_2011_code": 60
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 50,
+    "name": "Haridwar",
+    "census_2001_code": 13,
+    "census_2011_code": 68
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 51,
+    "name": "Nainital",
+    "census_2001_code": 11,
+    "census_2011_code": 66
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 52,
+    "name": "Pauri Garhwal",
+    "census_2001_code": 6,
+    "census_2011_code": 61
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 53,
+    "name": "Pithoragarh",
+    "census_2001_code": 7,
+    "census_2011_code": 62
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 54,
+    "name": "Rudra Prayag",
+    "census_2001_code": 3,
+    "census_2011_code": 58
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 55,
+    "name": "Tehri Garhwal",
+    "census_2001_code": 4,
+    "census_2011_code": 59
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 56,
+    "name": "Udam Singh Nagar",
+    "census_2001_code": 12,
+    "census_2011_code": 67
+  },
+  {
+    "lgd_state_code": 5,
+    "lgd_district_code": 57,
+    "name": "Uttar Kashi",
+    "census_2001_code": 1,
+    "census_2011_code": 56
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 58,
+    "name": "Ambala",
+    "census_2001_code": 2,
+    "census_2011_code": 70
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 59,
+    "name": "Bhiwani",
+    "census_2001_code": 13,
+    "census_2011_code": 81
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 60,
+    "name": "Faridabad",
+    "census_2001_code": 19,
+    "census_2011_code": 88
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 61,
+    "name": "Fatehabad",
+    "census_2001_code": 10,
+    "census_2011_code": 78
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 62,
+    "name": "Gurugram",
+    "census_2001_code": 18,
+    "census_2011_code": 86
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 63,
+    "name": "Hisar",
+    "census_2001_code": 12,
+    "census_2011_code": 80
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 64,
+    "name": "Jhajjar",
+    "census_2001_code": 15,
+    "census_2011_code": 83
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 65,
+    "name": "Jind",
+    "census_2001_code": 9,
+    "census_2011_code": 77
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 66,
+    "name": "Kaithal",
+    "census_2001_code": 5,
+    "census_2011_code": 73
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 67,
+    "name": "Karnal",
+    "census_2001_code": 6,
+    "census_2011_code": 74
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 68,
+    "name": "Kurukshetra",
+    "census_2001_code": 4,
+    "census_2011_code": 72
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 69,
+    "name": "Mahendragarh",
+    "census_2001_code": 16,
+    "census_2011_code": 84
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 70,
+    "name": "Panchkula",
+    "census_2001_code": 1,
+    "census_2011_code": 69
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 71,
+    "name": "Panipat",
+    "census_2001_code": 7,
+    "census_2011_code": 75
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 72,
+    "name": "Rewari",
+    "census_2001_code": 17,
+    "census_2011_code": 85
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 73,
+    "name": "Rohtak",
+    "census_2001_code": 14,
+    "census_2011_code": 82
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 74,
+    "name": "Sirsa",
+    "census_2001_code": 11,
+    "census_2011_code": 79
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 75,
+    "name": "Sonipat",
+    "census_2001_code": 8,
+    "census_2011_code": 76
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 76,
+    "name": "Yamunanagar",
+    "census_2001_code": 3,
+    "census_2011_code": 71
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 604,
+    "name": "Nuh",
+    "census_2001_code": null,
+    "census_2011_code": 87
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 619,
+    "name": "Palwal",
+    "census_2001_code": null,
+    "census_2011_code": 89
+  },
+  {
+    "lgd_state_code": 6,
+    "lgd_district_code": 701,
+    "name": "Charki Dadri",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 77,
+    "name": "Central",
+    "census_2001_code": 6,
+    "census_2011_code": 95
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 78,
+    "name": "East",
+    "census_2001_code": 4,
+    "census_2011_code": 93
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 79,
+    "name": "New Delhi",
+    "census_2001_code": 5,
+    "census_2011_code": 94
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 80,
+    "name": "North",
+    "census_2001_code": 2,
+    "census_2011_code": 91
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 81,
+    "name": "North East",
+    "census_2001_code": 3,
+    "census_2011_code": 92
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 82,
+    "name": "North West",
+    "census_2001_code": 1,
+    "census_2011_code": 90
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 83,
+    "name": "South",
+    "census_2001_code": 9,
+    "census_2011_code": 98
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 84,
+    "name": "South West",
+    "census_2001_code": 8,
+    "census_2011_code": 97
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 85,
+    "name": "West",
+    "census_2001_code": 7,
+    "census_2011_code": 96
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 670,
+    "name": "South East",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 7,
+    "lgd_district_code": 671,
+    "name": "Shahdara",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 86,
+    "name": "Ajmer",
+    "census_2001_code": 21,
+    "census_2011_code": 119
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 87,
+    "name": "Alwar",
+    "census_2001_code": 6,
+    "census_2011_code": 104
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 88,
+    "name": "Banswara",
+    "census_2001_code": 28,
+    "census_2011_code": 125
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 89,
+    "name": "Baran",
+    "census_2001_code": 31,
+    "census_2011_code": 128
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 90,
+    "name": "Barmer",
+    "census_2001_code": 17,
+    "census_2011_code": 115
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 91,
+    "name": "Bharatpur",
+    "census_2001_code": 7,
+    "census_2011_code": 105
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 92,
+    "name": "Bhilwara",
+    "census_2001_code": 24,
+    "census_2011_code": 122
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 93,
+    "name": "Bikaner",
+    "census_2001_code": 3,
+    "census_2011_code": 101
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 94,
+    "name": "Bundi",
+    "census_2001_code": 23,
+    "census_2011_code": 121
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 95,
+    "name": "Chittorgarh",
+    "census_2001_code": 29,
+    "census_2011_code": 126
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 96,
+    "name": "Churu",
+    "census_2001_code": 4,
+    "census_2011_code": 102
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 97,
+    "name": "Dausa",
+    "census_2001_code": 11,
+    "census_2011_code": 109
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 98,
+    "name": "Dholpur",
+    "census_2001_code": 8,
+    "census_2011_code": 106
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 99,
+    "name": "Dungarpur",
+    "census_2001_code": 27,
+    "census_2011_code": 124
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 100,
+    "name": "Ganganagar",
+    "census_2001_code": 1,
+    "census_2011_code": 99
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 101,
+    "name": "Hanumangarh",
+    "census_2001_code": 2,
+    "census_2011_code": 100
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 102,
+    "name": "Jaipur",
+    "census_2001_code": 12,
+    "census_2011_code": 110
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 103,
+    "name": "Jaisalmer",
+    "census_2001_code": 16,
+    "census_2011_code": 114
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 104,
+    "name": "Jalore",
+    "census_2001_code": 18,
+    "census_2011_code": 116
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 105,
+    "name": "Jhalawar",
+    "census_2001_code": 32,
+    "census_2011_code": 129
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 106,
+    "name": "Jhunjhunu",
+    "census_2001_code": 5,
+    "census_2011_code": 103
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 107,
+    "name": "Jodhpur",
+    "census_2001_code": 15,
+    "census_2011_code": 113
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 108,
+    "name": "Karauli",
+    "census_2001_code": 9,
+    "census_2011_code": 107
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 109,
+    "name": "Kota",
+    "census_2001_code": 30,
+    "census_2011_code": 127
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 110,
+    "name": "Nagaur",
+    "census_2001_code": 14,
+    "census_2011_code": 112
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 111,
+    "name": "Pali",
+    "census_2001_code": 20,
+    "census_2011_code": 118
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 112,
+    "name": "Rajsamand",
+    "census_2001_code": 25,
+    "census_2011_code": 123
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 113,
+    "name": "Sawai Madhopur",
+    "census_2001_code": 10,
+    "census_2011_code": 108
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 114,
+    "name": "Sikar",
+    "census_2001_code": 13,
+    "census_2011_code": 111
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 115,
+    "name": "Sirohi",
+    "census_2001_code": 19,
+    "census_2011_code": 117
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 116,
+    "name": "Tonk",
+    "census_2001_code": 22,
+    "census_2011_code": 120
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 117,
+    "name": "Udaipur",
+    "census_2001_code": 26,
+    "census_2011_code": 130
+  },
+  {
+    "lgd_state_code": 8,
+    "lgd_district_code": 629,
+    "name": "Pratapgarh",
+    "census_2001_code": null,
+    "census_2011_code": 131
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 118,
+    "name": "Agra",
+    "census_2001_code": 15,
+    "census_2011_code": 146
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 119,
+    "name": "Aligarh",
+    "census_2001_code": 12,
+    "census_2011_code": 143
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 120,
+    "name": "Prayagraj",
+    "census_2001_code": 45,
+    "census_2011_code": 175
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 121,
+    "name": "Ambedkar Nagar",
+    "census_2001_code": 48,
+    "census_2011_code": 178
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 122,
+    "name": "Auraiya",
+    "census_2001_code": 32,
+    "census_2011_code": 162
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 123,
+    "name": "Azamgarh",
+    "census_2001_code": 61,
+    "census_2011_code": 191
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 124,
+    "name": "Baghpat",
+    "census_2001_code": 8,
+    "census_2011_code": 139
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 125,
+    "name": "Bahraich",
+    "census_2001_code": 50,
+    "census_2011_code": 180
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 126,
+    "name": "Ballia",
+    "census_2001_code": 63,
+    "census_2011_code": 193
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 127,
+    "name": "Balrampur",
+    "census_2001_code": 52,
+    "census_2011_code": 182
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 128,
+    "name": "Banda",
+    "census_2001_code": 40,
+    "census_2011_code": 170
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 129,
+    "name": "Barabanki",
+    "census_2001_code": 46,
+    "census_2011_code": 176
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 130,
+    "name": "Bareilly",
+    "census_2001_code": 20,
+    "census_2011_code": 150
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 131,
+    "name": "Basti",
+    "census_2001_code": 55,
+    "census_2011_code": 185
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 132,
+    "name": "Bijnor",
+    "census_2001_code": 3,
+    "census_2011_code": 134
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 133,
+    "name": "Budaun",
+    "census_2001_code": 19,
+    "census_2011_code": 149
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 134,
+    "name": "Bulandshahr",
+    "census_2001_code": 11,
+    "census_2011_code": 142
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 135,
+    "name": "Chandauli",
+    "census_2001_code": 66,
+    "census_2011_code": 196
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 136,
+    "name": "Chitrakoot",
+    "census_2001_code": 41,
+    "census_2011_code": 171
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 137,
+    "name": "Deoria",
+    "census_2001_code": 60,
+    "census_2011_code": 190
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 138,
+    "name": "Etah",
+    "census_2001_code": 17,
+    "census_2011_code": 201
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 139,
+    "name": "Etawah",
+    "census_2001_code": 31,
+    "census_2011_code": 161
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 140,
+    "name": "Ayodhya",
+    "census_2001_code": 47,
+    "census_2011_code": 177
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 141,
+    "name": "Farrukhabad",
+    "census_2001_code": 29,
+    "census_2011_code": 159
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 142,
+    "name": "Fatehpur",
+    "census_2001_code": 42,
+    "census_2011_code": 172
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 143,
+    "name": "Firozabad",
+    "census_2001_code": 16,
+    "census_2011_code": 147
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 144,
+    "name": "Gautam Buddha Nagar",
+    "census_2001_code": 10,
+    "census_2011_code": 141
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 145,
+    "name": "Ghaziabad",
+    "census_2001_code": 9,
+    "census_2011_code": 140
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 146,
+    "name": "Ghazipur",
+    "census_2001_code": 65,
+    "census_2011_code": 195
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 147,
+    "name": "Gonda",
+    "census_2001_code": 53,
+    "census_2011_code": 183
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 148,
+    "name": "Gorakhpur",
+    "census_2001_code": 58,
+    "census_2011_code": 188
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 149,
+    "name": "Hamirpur",
+    "census_2001_code": 38,
+    "census_2011_code": 168
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 150,
+    "name": "Hardoi",
+    "census_2001_code": 25,
+    "census_2011_code": 155
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 151,
+    "name": "Jalaun",
+    "census_2001_code": 35,
+    "census_2011_code": 165
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 152,
+    "name": "Jaunpur",
+    "census_2001_code": 64,
+    "census_2011_code": 194
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 153,
+    "name": "Jhansi",
+    "census_2001_code": 36,
+    "census_2011_code": 166
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 154,
+    "name": "Amroha",
+    "census_2001_code": 6,
+    "census_2011_code": 137
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 155,
+    "name": "Kannauj",
+    "census_2001_code": 30,
+    "census_2011_code": 160
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 156,
+    "name": "Kanpur Dehat",
+    "census_2001_code": 33,
+    "census_2011_code": 163
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 157,
+    "name": "Kanpur Nagar",
+    "census_2001_code": 34,
+    "census_2011_code": 164
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 158,
+    "name": "Kaushambi",
+    "census_2001_code": 44,
+    "census_2011_code": 174
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 159,
+    "name": "Kheri",
+    "census_2001_code": 23,
+    "census_2011_code": 153
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 160,
+    "name": "Kushi Nagar",
+    "census_2001_code": 59,
+    "census_2011_code": 189
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 161,
+    "name": "Lalitpur",
+    "census_2001_code": 37,
+    "census_2011_code": 167
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 162,
+    "name": "Lucknow",
+    "census_2001_code": 27,
+    "census_2011_code": 157
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 163,
+    "name": "Hathras",
+    "census_2001_code": 13,
+    "census_2011_code": 144
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 164,
+    "name": "Maharajganj",
+    "census_2001_code": 57,
+    "census_2011_code": 187
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 165,
+    "name": "Mahoba",
+    "census_2001_code": 39,
+    "census_2011_code": 169
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 166,
+    "name": "Mainpuri",
+    "census_2001_code": 18,
+    "census_2011_code": 148
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 167,
+    "name": "Mathura",
+    "census_2001_code": 14,
+    "census_2011_code": 145
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 168,
+    "name": "Mau",
+    "census_2001_code": 62,
+    "census_2011_code": 192
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 169,
+    "name": "Meerut",
+    "census_2001_code": 7,
+    "census_2011_code": 138
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 170,
+    "name": "Mirzapur",
+    "census_2001_code": 69,
+    "census_2011_code": 199
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 171,
+    "name": "Moradabad",
+    "census_2001_code": 4,
+    "census_2011_code": 135
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 172,
+    "name": "Muzaffarnagar",
+    "census_2001_code": 2,
+    "census_2011_code": 133
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 173,
+    "name": "Pilibhit",
+    "census_2001_code": 21,
+    "census_2011_code": 151
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 174,
+    "name": "Pratapgarh",
+    "census_2001_code": 43,
+    "census_2011_code": 173
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 175,
+    "name": "Rae Bareli",
+    "census_2001_code": 28,
+    "census_2011_code": 158
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 176,
+    "name": "Rampur",
+    "census_2001_code": 5,
+    "census_2011_code": 136
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 177,
+    "name": "Saharanpur",
+    "census_2001_code": 1,
+    "census_2011_code": 132
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 178,
+    "name": "Sant Kabeer Nagar",
+    "census_2001_code": 56,
+    "census_2011_code": 186
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 179,
+    "name": "Bhadohi",
+    "census_2001_code": 68,
+    "census_2011_code": 198
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 180,
+    "name": "Shahjahanpur",
+    "census_2001_code": 22,
+    "census_2011_code": 152
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 181,
+    "name": "Shravasti",
+    "census_2001_code": 51,
+    "census_2011_code": 181
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 182,
+    "name": "Siddharth Nagar",
+    "census_2001_code": 54,
+    "census_2011_code": 184
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 183,
+    "name": "Sitapur",
+    "census_2001_code": 24,
+    "census_2011_code": 154
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 184,
+    "name": "Sonbhadra",
+    "census_2001_code": 70,
+    "census_2011_code": 200
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 185,
+    "name": "Sultanpur",
+    "census_2001_code": 49,
+    "census_2011_code": 179
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 186,
+    "name": "Unnao",
+    "census_2001_code": 26,
+    "census_2011_code": 156
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 187,
+    "name": "Varanasi",
+    "census_2001_code": 67,
+    "census_2011_code": 197
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 633,
+    "name": "Kasganj",
+    "census_2001_code": null,
+    "census_2011_code": 202
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 640,
+    "name": "Amethi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 659,
+    "name": "Sambhal",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 660,
+    "name": "Shamli",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 9,
+    "lgd_district_code": 661,
+    "name": "Hapur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 188,
+    "name": "Araria",
+    "census_2001_code": 7,
+    "census_2011_code": 209
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 189,
+    "name": "Aurangabad",
+    "census_2001_code": 34,
+    "census_2011_code": 235
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 190,
+    "name": "Banka",
+    "census_2001_code": 23,
+    "census_2011_code": 225
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 191,
+    "name": "Begusarai",
+    "census_2001_code": 20,
+    "census_2011_code": 222
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 192,
+    "name": "Bhagalpur",
+    "census_2001_code": 22,
+    "census_2011_code": 224
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 193,
+    "name": "Bhojpur",
+    "census_2001_code": 29,
+    "census_2011_code": 231
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 194,
+    "name": "Buxar",
+    "census_2001_code": 30,
+    "census_2011_code": 232
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 195,
+    "name": "Darbhanga",
+    "census_2001_code": 13,
+    "census_2011_code": 215
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 196,
+    "name": "Gaya",
+    "census_2001_code": 35,
+    "census_2011_code": 236
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 197,
+    "name": "Gopalganj",
+    "census_2001_code": 15,
+    "census_2011_code": 217
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 198,
+    "name": "Jamui",
+    "census_2001_code": 37,
+    "census_2011_code": 238
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 199,
+    "name": "Jehanabad",
+    "census_2001_code": 33,
+    "census_2011_code": 239
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 200,
+    "name": "Kaimur (bhabua)",
+    "census_2001_code": 31,
+    "census_2011_code": 233
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 201,
+    "name": "Katihar",
+    "census_2001_code": 10,
+    "census_2011_code": 212
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 202,
+    "name": "Khagaria",
+    "census_2001_code": 21,
+    "census_2011_code": 223
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 203,
+    "name": "Kishanganj",
+    "census_2001_code": 8,
+    "census_2011_code": 210
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 204,
+    "name": "Lakhisarai",
+    "census_2001_code": 25,
+    "census_2011_code": 227
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 205,
+    "name": "Madhepura",
+    "census_2001_code": 11,
+    "census_2011_code": 213
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 206,
+    "name": "Madhubani",
+    "census_2001_code": 5,
+    "census_2011_code": 207
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 207,
+    "name": "Munger",
+    "census_2001_code": 24,
+    "census_2011_code": 226
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 208,
+    "name": "Muzaffarpur",
+    "census_2001_code": 14,
+    "census_2011_code": 216
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 209,
+    "name": "Nalanda",
+    "census_2001_code": 27,
+    "census_2011_code": 229
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 210,
+    "name": "Nawada",
+    "census_2001_code": 36,
+    "census_2011_code": 237
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 211,
+    "name": "Pashchim Champaran",
+    "census_2001_code": 1,
+    "census_2011_code": 203
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 212,
+    "name": "Patna",
+    "census_2001_code": 28,
+    "census_2011_code": 230
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 213,
+    "name": "Purbi Champaran",
+    "census_2001_code": 2,
+    "census_2011_code": 204
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 214,
+    "name": "Purnia",
+    "census_2001_code": 9,
+    "census_2011_code": 211
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 215,
+    "name": "Rohtas",
+    "census_2001_code": 32,
+    "census_2011_code": 234
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 216,
+    "name": "Saharsa",
+    "census_2001_code": 12,
+    "census_2011_code": 214
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 217,
+    "name": "Samastipur",
+    "census_2001_code": 19,
+    "census_2011_code": 221
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 218,
+    "name": "Saran",
+    "census_2001_code": 17,
+    "census_2011_code": 219
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 219,
+    "name": "Sheikhpura",
+    "census_2001_code": 26,
+    "census_2011_code": 228
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 220,
+    "name": "Sheohar",
+    "census_2001_code": 3,
+    "census_2011_code": 205
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 221,
+    "name": "Sitamarhi",
+    "census_2001_code": 4,
+    "census_2011_code": 206
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 222,
+    "name": "Siwan",
+    "census_2001_code": 16,
+    "census_2011_code": 218
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 223,
+    "name": "Supaul",
+    "census_2001_code": 6,
+    "census_2011_code": 208
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 224,
+    "name": "Vaishali",
+    "census_2001_code": 18,
+    "census_2011_code": 220
+  },
+  {
+    "lgd_state_code": 10,
+    "lgd_district_code": 611,
+    "name": "Arwal",
+    "census_2001_code": 33,
+    "census_2011_code": 240
+  },
+  {
+    "lgd_state_code": 11,
+    "lgd_district_code": 225,
+    "name": "Gangtok",
+    "census_2001_code": 4,
+    "census_2011_code": 244
+  },
+  {
+    "lgd_state_code": 11,
+    "lgd_district_code": 226,
+    "name": "Mangan",
+    "census_2001_code": 1,
+    "census_2011_code": 241
+  },
+  {
+    "lgd_state_code": 11,
+    "lgd_district_code": 227,
+    "name": "Namchi",
+    "census_2001_code": 3,
+    "census_2011_code": 243
+  },
+  {
+    "lgd_state_code": 11,
+    "lgd_district_code": 228,
+    "name": "Gyalshing",
+    "census_2001_code": 2,
+    "census_2011_code": 242
+  },
+  {
+    "lgd_state_code": 11,
+    "lgd_district_code": 741,
+    "name": "Pakyong",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 11,
+    "lgd_district_code": 742,
+    "name": "Soreng",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 229,
+    "name": "Changlang",
+    "census_2001_code": 12,
+    "census_2011_code": 253
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 230,
+    "name": "Dibang Valley",
+    "census_2001_code": 10,
+    "census_2011_code": 257
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 231,
+    "name": "East Kameng",
+    "census_2001_code": 3,
+    "census_2011_code": 247
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 232,
+    "name": "East Siang",
+    "census_2001_code": 8,
+    "census_2011_code": 251
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 233,
+    "name": "Kurung Kumey",
+    "census_2001_code": 14,
+    "census_2011_code": 256
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 234,
+    "name": "Lohit",
+    "census_2001_code": 11,
+    "census_2011_code": 259
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 235,
+    "name": "Lower Dibang Valley",
+    "census_2001_code": 15,
+    "census_2011_code": 258
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 236,
+    "name": "Lower Subansiri",
+    "census_2001_code": 5,
+    "census_2011_code": 255
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 237,
+    "name": "Papum Pare",
+    "census_2001_code": 4,
+    "census_2011_code": 248
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 238,
+    "name": "Tawang",
+    "census_2001_code": 1,
+    "census_2011_code": 245
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 239,
+    "name": "Tirap",
+    "census_2001_code": 13,
+    "census_2011_code": 254
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 240,
+    "name": "Upper Siang",
+    "census_2001_code": 9,
+    "census_2011_code": 252
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 241,
+    "name": "Upper Subansiri",
+    "census_2001_code": 6,
+    "census_2011_code": 249
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 242,
+    "name": "West Kameng",
+    "census_2001_code": 2,
+    "census_2011_code": 246
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 243,
+    "name": "West Siang",
+    "census_2001_code": 7,
+    "census_2011_code": 250
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 628,
+    "name": "Anjaw",
+    "census_2001_code": null,
+    "census_2011_code": 260
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 666,
+    "name": "Longding",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 677,
+    "name": "Kra Daadi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 678,
+    "name": "Namsai",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 679,
+    "name": "Siang",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 718,
+    "name": "Kamle",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 719,
+    "name": "Lower Siang",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 723,
+    "name": "Pakke Kessang",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 724,
+    "name": "Leparada",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 12,
+    "lgd_district_code": 725,
+    "name": "Shi Yomi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 244,
+    "name": "Dimapur",
+    "census_2001_code": 6,
+    "census_2011_code": 265
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 245,
+    "name": "Kohima",
+    "census_2001_code": 7,
+    "census_2011_code": 270
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 246,
+    "name": "Mokokchung",
+    "census_2001_code": 3,
+    "census_2011_code": 262
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 247,
+    "name": "Mon",
+    "census_2001_code": 1,
+    "census_2011_code": 261
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 248,
+    "name": "Phek",
+    "census_2001_code": 8,
+    "census_2011_code": 266
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 249,
+    "name": "Tuensang",
+    "census_2001_code": 2,
+    "census_2011_code": 267
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 250,
+    "name": "Wokha",
+    "census_2001_code": 5,
+    "census_2011_code": 264
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 251,
+    "name": "Zunheboto",
+    "census_2001_code": 4,
+    "census_2011_code": 263
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 613,
+    "name": "Peren",
+    "census_2001_code": 7,
+    "census_2011_code": 271
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 614,
+    "name": "Kiphire",
+    "census_2001_code": 2,
+    "census_2011_code": 269
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 615,
+    "name": "Longleng",
+    "census_2001_code": 2,
+    "census_2011_code": 268
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 736,
+    "name": "Noklak",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 757,
+    "name": "Tseminyu",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 13,
+    "lgd_district_code": 758,
+    "name": "Chumoukedima",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 252,
+    "name": "Bishnupur",
+    "census_2001_code": 4,
+    "census_2011_code": 275
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 253,
+    "name": "Chandel",
+    "census_2001_code": 9,
+    "census_2011_code": 280
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 254,
+    "name": "Churachandpur",
+    "census_2001_code": 3,
+    "census_2011_code": 274
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 255,
+    "name": "Imphal East",
+    "census_2001_code": 7,
+    "census_2011_code": 278
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 256,
+    "name": "Imphal West",
+    "census_2001_code": 6,
+    "census_2011_code": 277
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 257,
+    "name": "Senapati",
+    "census_2001_code": 1,
+    "census_2011_code": 272
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 258,
+    "name": "Tamenglong",
+    "census_2001_code": 2,
+    "census_2011_code": 273
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 259,
+    "name": "Thoubal",
+    "census_2001_code": 5,
+    "census_2011_code": 276
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 260,
+    "name": "Ukhrul",
+    "census_2001_code": 8,
+    "census_2011_code": 279
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 711,
+    "name": "Kakching",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 712,
+    "name": "Kangpokpi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 713,
+    "name": "Jiribam",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 714,
+    "name": "Noney",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 715,
+    "name": "Pherzawl",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 716,
+    "name": "Tengnoupal",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 14,
+    "lgd_district_code": 717,
+    "name": "Kamjong",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 261,
+    "name": "Aizawl",
+    "census_2001_code": 3,
+    "census_2011_code": 283
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 262,
+    "name": "Champhai",
+    "census_2001_code": 4,
+    "census_2011_code": 284
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 263,
+    "name": "Kolasib",
+    "census_2001_code": 2,
+    "census_2011_code": 282
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 264,
+    "name": "Lawngtlai",
+    "census_2001_code": 7,
+    "census_2011_code": 287
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 265,
+    "name": "Lunglei",
+    "census_2001_code": 6,
+    "census_2011_code": 286
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 266,
+    "name": "Mamit",
+    "census_2001_code": 1,
+    "census_2011_code": 281
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 267,
+    "name": "Saiha",
+    "census_2001_code": 8,
+    "census_2011_code": 288
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 268,
+    "name": "Serchhip",
+    "census_2001_code": 5,
+    "census_2011_code": 285
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 726,
+    "name": "Hnahthial",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 727,
+    "name": "Saitual",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 15,
+    "lgd_district_code": 728,
+    "name": "Khawzawl",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 269,
+    "name": "Dhalai",
+    "census_2001_code": 3,
+    "census_2011_code": 291
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 270,
+    "name": "North Tripura",
+    "census_2001_code": 4,
+    "census_2011_code": 292
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 271,
+    "name": "South Tripura",
+    "census_2001_code": 2,
+    "census_2011_code": 290
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 272,
+    "name": "West Tripura",
+    "census_2001_code": 1,
+    "census_2011_code": 289
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 652,
+    "name": "Khowai",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 653,
+    "name": "Sepahijala",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 654,
+    "name": "Gomati",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 16,
+    "lgd_district_code": 655,
+    "name": "Unakoti",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 273,
+    "name": "East Garo Hills",
+    "census_2001_code": 2,
+    "census_2011_code": 294
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 274,
+    "name": "East Khasi Hills",
+    "census_2001_code": 6,
+    "census_2011_code": 298
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 275,
+    "name": "West Jaintia Hills",
+    "census_2001_code": 7,
+    "census_2011_code": 299
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 276,
+    "name": "Ri Bhoi",
+    "census_2001_code": 5,
+    "census_2011_code": 297
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 277,
+    "name": "South Garo Hills",
+    "census_2001_code": 3,
+    "census_2011_code": 295
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 278,
+    "name": "West Garo Hills",
+    "census_2001_code": 1,
+    "census_2011_code": 293
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 279,
+    "name": "West Khasi Hills",
+    "census_2001_code": 4,
+    "census_2011_code": 296
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 656,
+    "name": "North Garo Hills",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 657,
+    "name": "East Jaintia Hills",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 658,
+    "name": "South West Khasi Hills",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 663,
+    "name": "South West Garo Hills",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 17,
+    "lgd_district_code": 740,
+    "name": "Eastern West Khasi Hills",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 280,
+    "name": "Barpeta",
+    "census_2001_code": 5,
+    "census_2011_code": 303
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 281,
+    "name": "Bongaigaon",
+    "census_2001_code": 4,
+    "census_2011_code": 319
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 282,
+    "name": "Cachar",
+    "census_2001_code": 21,
+    "census_2011_code": 316
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 283,
+    "name": "Darrang",
+    "census_2001_code": 8,
+    "census_2011_code": 325
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 284,
+    "name": "Dhemaji",
+    "census_2001_code": 13,
+    "census_2011_code": 308
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 285,
+    "name": "Dhubri",
+    "census_2001_code": 2,
+    "census_2011_code": 301
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 286,
+    "name": "Dibrugarh",
+    "census_2001_code": 15,
+    "census_2011_code": 310
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 287,
+    "name": "Goalpara",
+    "census_2001_code": 3,
+    "census_2011_code": 302
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 288,
+    "name": "Golaghat",
+    "census_2001_code": 18,
+    "census_2011_code": 313
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 289,
+    "name": "Hailakandi",
+    "census_2001_code": 23,
+    "census_2011_code": 318
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 290,
+    "name": "Jorhat",
+    "census_2001_code": 17,
+    "census_2011_code": 312
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 291,
+    "name": "Kamrup",
+    "census_2001_code": 6,
+    "census_2011_code": 321
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 292,
+    "name": "Karbi Anglong",
+    "census_2001_code": 19,
+    "census_2011_code": 314
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 293,
+    "name": "Karimganj",
+    "census_2001_code": 22,
+    "census_2011_code": 317
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 294,
+    "name": "Kokrajhar",
+    "census_2001_code": 1,
+    "census_2011_code": 300
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 295,
+    "name": "Lakhimpur",
+    "census_2001_code": 12,
+    "census_2011_code": 307
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 296,
+    "name": "Marigaon",
+    "census_2001_code": 9,
+    "census_2011_code": 304
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 297,
+    "name": "Nagaon",
+    "census_2001_code": 10,
+    "census_2011_code": 305
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 298,
+    "name": "Nalbari",
+    "census_2001_code": 7,
+    "census_2011_code": 323
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 299,
+    "name": "Dima Hasao",
+    "census_2001_code": 20,
+    "census_2011_code": 315
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 300,
+    "name": "Sivasagar",
+    "census_2001_code": 16,
+    "census_2011_code": 311
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 301,
+    "name": "Sonitpur",
+    "census_2001_code": 11,
+    "census_2011_code": 306
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 302,
+    "name": "Tinsukia",
+    "census_2001_code": 14,
+    "census_2011_code": 309
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 612,
+    "name": "Chirang",
+    "census_2001_code": null,
+    "census_2011_code": 320
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 616,
+    "name": "Baksa",
+    "census_2001_code": null,
+    "census_2011_code": 324
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 617,
+    "name": "Udalguri",
+    "census_2001_code": null,
+    "census_2011_code": 326
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 618,
+    "name": "Kamrup Metro",
+    "census_2001_code": null,
+    "census_2011_code": 322
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 705,
+    "name": "Biswanath",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 706,
+    "name": "Majuli",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 707,
+    "name": "South Salmara Mancachar",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 708,
+    "name": "Charaideo",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 709,
+    "name": "Hojai",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 710,
+    "name": "West Karbi Anglong",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 739,
+    "name": "Bajali",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 18,
+    "lgd_district_code": 756,
+    "name": "Tamulpur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 303,
+    "name": "24 Paraganas North",
+    "census_2001_code": 11,
+    "census_2011_code": 337
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 304,
+    "name": "24 Paraganas South",
+    "census_2001_code": 18,
+    "census_2011_code": 343
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 305,
+    "name": "Bankura",
+    "census_2001_code": 13,
+    "census_2011_code": 339
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 306,
+    "name": "Purba Bardhaman",
+    "census_2001_code": 9,
+    "census_2011_code": 335
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 307,
+    "name": "Birbhum",
+    "census_2001_code": 8,
+    "census_2011_code": 334
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 308,
+    "name": "Coochbehar",
+    "census_2001_code": 3,
+    "census_2011_code": 329
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 309,
+    "name": "Darjeeling",
+    "census_2001_code": 1,
+    "census_2011_code": 327
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 310,
+    "name": "Dinajpur Dakshin",
+    "census_2001_code": 5,
+    "census_2011_code": 331
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 311,
+    "name": "Dinajpur Uttar",
+    "census_2001_code": 4,
+    "census_2011_code": 330
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 312,
+    "name": "Hooghly",
+    "census_2001_code": 12,
+    "census_2011_code": 338
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 313,
+    "name": "Howrah",
+    "census_2001_code": 16,
+    "census_2011_code": 341
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 314,
+    "name": "Jalpaiguri",
+    "census_2001_code": 2,
+    "census_2011_code": 328
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 315,
+    "name": "Kolkata",
+    "census_2001_code": 17,
+    "census_2011_code": 342
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 316,
+    "name": "Maldah",
+    "census_2001_code": 6,
+    "census_2011_code": 332
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 317,
+    "name": "Medinipur East",
+    "census_2001_code": 15,
+    "census_2011_code": 345
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 318,
+    "name": "Medinipur West",
+    "census_2001_code": 15,
+    "census_2011_code": 344
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 319,
+    "name": "Murshidabad",
+    "census_2001_code": 7,
+    "census_2011_code": 333
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 320,
+    "name": "Nadia",
+    "census_2001_code": 10,
+    "census_2011_code": 336
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 321,
+    "name": "Purulia",
+    "census_2001_code": 14,
+    "census_2011_code": 340
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 664,
+    "name": "Alipurduar",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 702,
+    "name": "Kalimpong",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 703,
+    "name": "Jhargram",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 19,
+    "lgd_district_code": 704,
+    "name": "Paschim Bardhaman",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 322,
+    "name": "Bokaro",
+    "census_2001_code": 13,
+    "census_2011_code": 355
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 323,
+    "name": "Chatra",
+    "census_2001_code": 3,
+    "census_2011_code": 347
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 324,
+    "name": "Deoghar",
+    "census_2001_code": 7,
+    "census_2011_code": 350
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 325,
+    "name": "Dhanbad",
+    "census_2001_code": 12,
+    "census_2011_code": 354
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 326,
+    "name": "Dumka",
+    "census_2001_code": 11,
+    "census_2011_code": 362
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 327,
+    "name": "East Singhbum",
+    "census_2001_code": 18,
+    "census_2011_code": 357
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 328,
+    "name": "Garhwa",
+    "census_2001_code": 1,
+    "census_2011_code": 346
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 329,
+    "name": "Giridih",
+    "census_2001_code": 6,
+    "census_2011_code": 349
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 330,
+    "name": "Godda",
+    "census_2001_code": 8,
+    "census_2011_code": 351
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 331,
+    "name": "Gumla",
+    "census_2001_code": 16,
+    "census_2011_code": 366
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 332,
+    "name": "Hazaribagh",
+    "census_2001_code": 4,
+    "census_2011_code": 360
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 333,
+    "name": "Jamtara",
+    "census_2001_code": 20,
+    "census_2011_code": 363
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 334,
+    "name": "Koderma",
+    "census_2001_code": 5,
+    "census_2011_code": 348
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 335,
+    "name": "Latehar",
+    "census_2001_code": 2,
+    "census_2011_code": 359
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 336,
+    "name": "Lohardaga",
+    "census_2001_code": 15,
+    "census_2011_code": 356
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 337,
+    "name": "Pakur",
+    "census_2001_code": 10,
+    "census_2011_code": 353
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 338,
+    "name": "Palamu",
+    "census_2001_code": 2,
+    "census_2011_code": 358
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 339,
+    "name": "Ranchi",
+    "census_2001_code": 14,
+    "census_2011_code": 364
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 340,
+    "name": "Sahebganj",
+    "census_2001_code": 9,
+    "census_2011_code": 352
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 341,
+    "name": "Saraikela Kharsawan",
+    "census_2001_code": 17,
+    "census_2011_code": 369
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 342,
+    "name": "Simdega",
+    "census_2001_code": 21,
+    "census_2011_code": 367
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 343,
+    "name": "West Singhbhum",
+    "census_2001_code": 17,
+    "census_2011_code": 368
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 606,
+    "name": "Khunti",
+    "census_2001_code": 14,
+    "census_2011_code": 365
+  },
+  {
+    "lgd_state_code": 20,
+    "lgd_district_code": 607,
+    "name": "Ramgarh",
+    "census_2001_code": 4,
+    "census_2011_code": 361
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 344,
+    "name": "Anugul",
+    "census_2001_code": 15,
+    "census_2011_code": 384
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 345,
+    "name": "Balangir",
+    "census_2001_code": 24,
+    "census_2011_code": 393
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 346,
+    "name": "Baleshwar",
+    "census_2001_code": 8,
+    "census_2011_code": 377
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 347,
+    "name": "Bargarh",
+    "census_2001_code": 1,
+    "census_2011_code": 370
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 348,
+    "name": "Bhadrak",
+    "census_2001_code": 9,
+    "census_2011_code": 378
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 349,
+    "name": "Boudh",
+    "census_2001_code": 22,
+    "census_2011_code": 391
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 350,
+    "name": "Cuttack",
+    "census_2001_code": 12,
+    "census_2011_code": 381
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 351,
+    "name": "Deogarh",
+    "census_2001_code": 4,
+    "census_2011_code": 373
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 352,
+    "name": "Dhenkanal",
+    "census_2001_code": 14,
+    "census_2011_code": 383
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 353,
+    "name": "Gajapati",
+    "census_2001_code": 20,
+    "census_2011_code": 389
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 354,
+    "name": "Ganjam",
+    "census_2001_code": 19,
+    "census_2011_code": 388
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 355,
+    "name": "Jagatsinghapur",
+    "census_2001_code": 11,
+    "census_2011_code": 380
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 356,
+    "name": "Jajapur",
+    "census_2001_code": 13,
+    "census_2011_code": 382
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 357,
+    "name": "Jharsuguda",
+    "census_2001_code": 2,
+    "census_2011_code": 371
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 358,
+    "name": "Kalahandi",
+    "census_2001_code": 26,
+    "census_2011_code": 395
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 359,
+    "name": "Kandhamal",
+    "census_2001_code": 21,
+    "census_2011_code": 390
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 360,
+    "name": "Kendrapara",
+    "census_2001_code": 10,
+    "census_2011_code": 379
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 361,
+    "name": "Kendujhar",
+    "census_2001_code": 6,
+    "census_2011_code": 375
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 362,
+    "name": "Khordha",
+    "census_2001_code": 17,
+    "census_2011_code": 386
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 363,
+    "name": "Koraput",
+    "census_2001_code": 29,
+    "census_2011_code": 398
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 364,
+    "name": "Malkangiri",
+    "census_2001_code": 30,
+    "census_2011_code": 399
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 365,
+    "name": "Mayurbhanj",
+    "census_2001_code": 7,
+    "census_2011_code": 376
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 366,
+    "name": "Nabarangpur",
+    "census_2001_code": 28,
+    "census_2011_code": 397
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 367,
+    "name": "Nayagarh",
+    "census_2001_code": 16,
+    "census_2011_code": 385
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 368,
+    "name": "Nuapada",
+    "census_2001_code": 25,
+    "census_2011_code": 394
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 369,
+    "name": "Puri",
+    "census_2001_code": 18,
+    "census_2011_code": 387
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 370,
+    "name": "Rayagada",
+    "census_2001_code": 27,
+    "census_2011_code": 396
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 371,
+    "name": "Sambalpur",
+    "census_2001_code": 3,
+    "census_2011_code": 372
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 372,
+    "name": "Sonepur",
+    "census_2001_code": 23,
+    "census_2011_code": 392
+  },
+  {
+    "lgd_state_code": 21,
+    "lgd_district_code": 373,
+    "name": "Sundargarh",
+    "census_2001_code": 5,
+    "census_2011_code": 374
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 374,
+    "name": "Bastar",
+    "census_2001_code": 15,
+    "census_2011_code": 414
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 375,
+    "name": "Bilaspur",
+    "census_2001_code": 7,
+    "census_2011_code": 406
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 376,
+    "name": "Dantewada",
+    "census_2001_code": 16,
+    "census_2011_code": 416
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 377,
+    "name": "Dhamtari",
+    "census_2001_code": 13,
+    "census_2011_code": 412
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 378,
+    "name": "Durg",
+    "census_2001_code": 10,
+    "census_2011_code": 409
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 379,
+    "name": "Janjgir-champa",
+    "census_2001_code": 6,
+    "census_2011_code": 405
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 380,
+    "name": "Jashpur",
+    "census_2001_code": 3,
+    "census_2011_code": 402
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 381,
+    "name": "Kanker",
+    "census_2001_code": 14,
+    "census_2011_code": 413
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 382,
+    "name": "Kabirdham",
+    "census_2001_code": 8,
+    "census_2011_code": 407
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 383,
+    "name": "Korba",
+    "census_2001_code": 5,
+    "census_2011_code": 404
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 384,
+    "name": "Korea",
+    "census_2001_code": 1,
+    "census_2011_code": 400
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 385,
+    "name": "Mahasamund",
+    "census_2001_code": 12,
+    "census_2011_code": 411
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 386,
+    "name": "Raigarh",
+    "census_2001_code": 4,
+    "census_2011_code": 403
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 387,
+    "name": "Raipur",
+    "census_2001_code": 11,
+    "census_2011_code": 410
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 388,
+    "name": "Rajnandgaon",
+    "census_2001_code": 9,
+    "census_2011_code": 408
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 389,
+    "name": "Surguja",
+    "census_2001_code": 2,
+    "census_2011_code": 401
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 636,
+    "name": "Bijapur",
+    "census_2001_code": 16,
+    "census_2011_code": 417
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 637,
+    "name": "Narayanpur",
+    "census_2001_code": null,
+    "census_2011_code": 415
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 642,
+    "name": "Sukma",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 643,
+    "name": "Kondagaon",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 644,
+    "name": "Baloda Bazar",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 645,
+    "name": "Gariyaband",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 646,
+    "name": "Balod",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 647,
+    "name": "Mungeli",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 648,
+    "name": "Surajpur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 649,
+    "name": "Balrampur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 650,
+    "name": "Bemetara",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 734,
+    "name": "Gaurella Pendra Marwahi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 759,
+    "name": "Khairgarh Chhuikhadan Gandai",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 760,
+    "name": "Manendragarh Chirimiri Bharatpur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 761,
+    "name": "Mohla Manpur Ambagarh Chouki",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 762,
+    "name": "Sakti",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 22,
+    "lgd_district_code": 763,
+    "name": "Sarangarh Bilaigarh",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 390,
+    "name": "Anuppur",
+    "census_2001_code": 16,
+    "census_2011_code": 461
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 391,
+    "name": "Ashoknagar",
+    "census_2001_code": 46,
+    "census_2011_code": 459
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 392,
+    "name": "Balaghat",
+    "census_2001_code": 45,
+    "census_2011_code": 457
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 393,
+    "name": "Barwani",
+    "census_2001_code": 28,
+    "census_2011_code": 441
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 394,
+    "name": "Betul",
+    "census_2001_code": 35,
+    "census_2011_code": 447
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 395,
+    "name": "Bhind",
+    "census_2001_code": 3,
+    "census_2011_code": 420
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 396,
+    "name": "Bhopal",
+    "census_2001_code": 32,
+    "census_2011_code": 444
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 397,
+    "name": "Burhanpur",
+    "census_2001_code": 29,
+    "census_2011_code": 467
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 398,
+    "name": "Chhatarpur",
+    "census_2001_code": 9,
+    "census_2011_code": 425
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 399,
+    "name": "Chhindwara",
+    "census_2001_code": 43,
+    "census_2011_code": 455
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 400,
+    "name": "Damoh",
+    "census_2001_code": 12,
+    "census_2011_code": 428
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 401,
+    "name": "Datia",
+    "census_2001_code": 5,
+    "census_2011_code": 422
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 402,
+    "name": "Dewas",
+    "census_2001_code": 23,
+    "census_2011_code": 437
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 403,
+    "name": "Dhar",
+    "census_2001_code": 25,
+    "census_2011_code": 438
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 404,
+    "name": "Dindori",
+    "census_2001_code": 41,
+    "census_2011_code": 453
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 405,
+    "name": "East Nimar",
+    "census_2001_code": 29,
+    "census_2011_code": 466
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 406,
+    "name": "Guna",
+    "census_2001_code": 7,
+    "census_2011_code": 458
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 407,
+    "name": "Gwalior",
+    "census_2001_code": 4,
+    "census_2011_code": 421
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 408,
+    "name": "Harda",
+    "census_2001_code": 36,
+    "census_2011_code": 448
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 409,
+    "name": "Narmadapuram",
+    "census_2001_code": 37,
+    "census_2011_code": 449
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 410,
+    "name": "Indore",
+    "census_2001_code": 26,
+    "census_2011_code": 439
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 411,
+    "name": "Jabalpur",
+    "census_2001_code": 39,
+    "census_2011_code": 451
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 412,
+    "name": "Jhabua",
+    "census_2001_code": 24,
+    "census_2011_code": 464
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 413,
+    "name": "Katni",
+    "census_2001_code": 38,
+    "census_2011_code": 450
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 414,
+    "name": "Khargone",
+    "census_2001_code": 27,
+    "census_2011_code": 440
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 415,
+    "name": "Mandla",
+    "census_2001_code": 42,
+    "census_2011_code": 454
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 416,
+    "name": "Mandsaur",
+    "census_2001_code": 19,
+    "census_2011_code": 433
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 417,
+    "name": "Morena",
+    "census_2001_code": 2,
+    "census_2011_code": 419
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 418,
+    "name": "Narsinghpur",
+    "census_2001_code": 40,
+    "census_2011_code": 452
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 419,
+    "name": "Neemuch",
+    "census_2001_code": 18,
+    "census_2011_code": 432
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 420,
+    "name": "Panna",
+    "census_2001_code": 10,
+    "census_2011_code": 426
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 421,
+    "name": "Raisen",
+    "census_2001_code": 34,
+    "census_2011_code": 446
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 422,
+    "name": "Rajgarh",
+    "census_2001_code": 30,
+    "census_2011_code": 442
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 423,
+    "name": "Ratlam",
+    "census_2001_code": 20,
+    "census_2011_code": 434
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 424,
+    "name": "Rewa",
+    "census_2001_code": 14,
+    "census_2011_code": 430
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 425,
+    "name": "Sagar",
+    "census_2001_code": 11,
+    "census_2011_code": 427
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 426,
+    "name": "Satna",
+    "census_2001_code": 13,
+    "census_2011_code": 429
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 427,
+    "name": "Sehore",
+    "census_2001_code": 33,
+    "census_2011_code": 445
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 428,
+    "name": "Seoni",
+    "census_2001_code": 44,
+    "census_2011_code": 456
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 429,
+    "name": "Shahdol",
+    "census_2001_code": 16,
+    "census_2011_code": 460
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 430,
+    "name": "Shajapur",
+    "census_2001_code": 22,
+    "census_2011_code": 436
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 431,
+    "name": "Sheopur",
+    "census_2001_code": 1,
+    "census_2011_code": 418
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 432,
+    "name": "Shivpuri",
+    "census_2001_code": 6,
+    "census_2011_code": 423
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 433,
+    "name": "Sidhi",
+    "census_2001_code": 17,
+    "census_2011_code": 462
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 434,
+    "name": "Tikamgarh",
+    "census_2001_code": 8,
+    "census_2011_code": 424
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 435,
+    "name": "Ujjain",
+    "census_2001_code": 21,
+    "census_2011_code": 435
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 436,
+    "name": "Umaria",
+    "census_2001_code": 15,
+    "census_2011_code": 431
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 437,
+    "name": "Vidisha",
+    "census_2001_code": 31,
+    "census_2011_code": 443
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 638,
+    "name": "Singrauli",
+    "census_2001_code": null,
+    "census_2011_code": 463
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 639,
+    "name": "Alirajpur",
+    "census_2001_code": 24,
+    "census_2011_code": 465
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 667,
+    "name": "Agar Malwa",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 23,
+    "lgd_district_code": 722,
+    "name": "Niwari",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 438,
+    "name": "Ahmadabad",
+    "census_2001_code": 7,
+    "census_2011_code": 474
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 439,
+    "name": "Amreli",
+    "census_2001_code": 13,
+    "census_2011_code": 480
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 440,
+    "name": "Anand",
+    "census_2001_code": 15,
+    "census_2011_code": 482
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 441,
+    "name": "Banas Kantha",
+    "census_2001_code": 2,
+    "census_2011_code": 469
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 442,
+    "name": "Bharuch",
+    "census_2001_code": 21,
+    "census_2011_code": 488
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 443,
+    "name": "Bhavnagar",
+    "census_2001_code": 14,
+    "census_2011_code": 481
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 444,
+    "name": "Dang",
+    "census_2001_code": 23,
+    "census_2011_code": 489
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 445,
+    "name": "Dohad",
+    "census_2001_code": 18,
+    "census_2011_code": 485
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 446,
+    "name": "Gandhinagar",
+    "census_2001_code": 6,
+    "census_2011_code": 473
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 447,
+    "name": "Jamnagar",
+    "census_2001_code": 10,
+    "census_2011_code": 477
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 448,
+    "name": "Junagadh",
+    "census_2001_code": 12,
+    "census_2011_code": 479
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 449,
+    "name": "Kachchh",
+    "census_2001_code": 1,
+    "census_2011_code": 468
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 450,
+    "name": "Kheda",
+    "census_2001_code": 16,
+    "census_2011_code": 483
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 451,
+    "name": "Mahesana",
+    "census_2001_code": 4,
+    "census_2011_code": 471
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 452,
+    "name": "Narmada",
+    "census_2001_code": 20,
+    "census_2011_code": 487
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 453,
+    "name": "Navsari",
+    "census_2001_code": 24,
+    "census_2011_code": 490
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 454,
+    "name": "Panch Mahals",
+    "census_2001_code": 17,
+    "census_2011_code": 484
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 455,
+    "name": "Patan",
+    "census_2001_code": 3,
+    "census_2011_code": 470
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 456,
+    "name": "Porbandar",
+    "census_2001_code": 11,
+    "census_2011_code": 478
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 457,
+    "name": "Rajkot",
+    "census_2001_code": 9,
+    "census_2011_code": 476
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 458,
+    "name": "Sabar Kantha",
+    "census_2001_code": 5,
+    "census_2011_code": 472
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 459,
+    "name": "Surat",
+    "census_2001_code": 22,
+    "census_2011_code": 492
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 460,
+    "name": "Surendranagar",
+    "census_2001_code": 8,
+    "census_2011_code": 475
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 461,
+    "name": "Vadodara",
+    "census_2001_code": 19,
+    "census_2011_code": 486
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 462,
+    "name": "Valsad",
+    "census_2001_code": 25,
+    "census_2011_code": 491
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 641,
+    "name": "Tapi",
+    "census_2001_code": null,
+    "census_2011_code": 493
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 668,
+    "name": "Chhotaudepur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 669,
+    "name": "Mahisagar",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 672,
+    "name": "Arvalli",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 673,
+    "name": "Morbi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 674,
+    "name": "Devbhumi Dwarka",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 675,
+    "name": "Gir Somnath",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 24,
+    "lgd_district_code": 676,
+    "name": "Botad",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 466,
+    "name": "Ahmednagar",
+    "census_2001_code": 26,
+    "census_2011_code": 522
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 467,
+    "name": "Akola",
+    "census_2001_code": 5,
+    "census_2011_code": 501
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 468,
+    "name": "Amravati",
+    "census_2001_code": 7,
+    "census_2011_code": 503
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 469,
+    "name": "Aurangabad",
+    "census_2001_code": 19,
+    "census_2011_code": 515
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 470,
+    "name": "Beed",
+    "census_2001_code": 27,
+    "census_2011_code": 523
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 471,
+    "name": "Bhandara",
+    "census_2001_code": 10,
+    "census_2011_code": 506
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 472,
+    "name": "Buldhana",
+    "census_2001_code": 4,
+    "census_2011_code": 500
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 473,
+    "name": "Chandrapur",
+    "census_2001_code": 13,
+    "census_2011_code": 509
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 474,
+    "name": "Dhule",
+    "census_2001_code": 2,
+    "census_2011_code": 498
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 475,
+    "name": "Gadchiroli",
+    "census_2001_code": 12,
+    "census_2011_code": 508
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 476,
+    "name": "Gondia",
+    "census_2001_code": 11,
+    "census_2011_code": 507
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 477,
+    "name": "Hingoli",
+    "census_2001_code": 16,
+    "census_2011_code": 512
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 478,
+    "name": "Jalgaon",
+    "census_2001_code": 3,
+    "census_2011_code": 499
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 479,
+    "name": "Jalna",
+    "census_2001_code": 18,
+    "census_2011_code": 514
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 480,
+    "name": "Kolhapur",
+    "census_2001_code": 34,
+    "census_2011_code": 530
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 481,
+    "name": "Latur",
+    "census_2001_code": 28,
+    "census_2011_code": 524
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 482,
+    "name": "Mumbai",
+    "census_2001_code": 23,
+    "census_2011_code": 519
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 483,
+    "name": "Mumbai Suburban",
+    "census_2001_code": 22,
+    "census_2011_code": 518
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 484,
+    "name": "Nagpur",
+    "census_2001_code": 9,
+    "census_2011_code": 505
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 485,
+    "name": "Nanded",
+    "census_2001_code": 15,
+    "census_2011_code": 511
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 486,
+    "name": "Nandurbar",
+    "census_2001_code": 1,
+    "census_2011_code": 497
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 487,
+    "name": "Nashik",
+    "census_2001_code": 20,
+    "census_2011_code": 516
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 488,
+    "name": "Osmanabad",
+    "census_2001_code": 29,
+    "census_2011_code": 525
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 489,
+    "name": "Parbhani",
+    "census_2001_code": 17,
+    "census_2011_code": 513
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 490,
+    "name": "Pune",
+    "census_2001_code": 25,
+    "census_2011_code": 521
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 491,
+    "name": "Raigad",
+    "census_2001_code": 24,
+    "census_2011_code": 520
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 492,
+    "name": "Ratnagiri",
+    "census_2001_code": 32,
+    "census_2011_code": 528
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 493,
+    "name": "Sangli",
+    "census_2001_code": 35,
+    "census_2011_code": 531
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 494,
+    "name": "Satara",
+    "census_2001_code": 31,
+    "census_2011_code": 527
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 495,
+    "name": "Sindhudurg",
+    "census_2001_code": 33,
+    "census_2011_code": 529
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 496,
+    "name": "Solapur",
+    "census_2001_code": 30,
+    "census_2011_code": 526
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 497,
+    "name": "Thane",
+    "census_2001_code": 21,
+    "census_2011_code": 517
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 498,
+    "name": "Wardha",
+    "census_2001_code": 8,
+    "census_2011_code": 504
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 499,
+    "name": "Washim",
+    "census_2001_code": 6,
+    "census_2011_code": 502
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 500,
+    "name": "Yavatmal",
+    "census_2001_code": 14,
+    "census_2011_code": 510
+  },
+  {
+    "lgd_state_code": 27,
+    "lgd_district_code": 665,
+    "name": "Palghar",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 502,
+    "name": "Anantapur",
+    "census_2001_code": 22,
+    "census_2011_code": 553
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 503,
+    "name": "Chittoor",
+    "census_2001_code": 23,
+    "census_2011_code": 554
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 504,
+    "name": "Y.s.r.",
+    "census_2001_code": 20,
+    "census_2011_code": 551
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 505,
+    "name": "East Godavari",
+    "census_2001_code": 14,
+    "census_2011_code": 545
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 506,
+    "name": "Guntur",
+    "census_2001_code": 17,
+    "census_2011_code": 548
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 510,
+    "name": "Krishna",
+    "census_2001_code": 16,
+    "census_2011_code": 547
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 511,
+    "name": "Kurnool",
+    "census_2001_code": 21,
+    "census_2011_code": 552
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 515,
+    "name": "Spsr Nellore",
+    "census_2001_code": 19,
+    "census_2011_code": 550
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 517,
+    "name": "Prakasam",
+    "census_2001_code": 18,
+    "census_2011_code": 549
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 519,
+    "name": "Srikakulam",
+    "census_2001_code": 11,
+    "census_2011_code": 542
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 520,
+    "name": "Visakhapatanam",
+    "census_2001_code": 13,
+    "census_2011_code": 544
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 521,
+    "name": "Vizianagaram",
+    "census_2001_code": 12,
+    "census_2011_code": 543
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 523,
+    "name": "West Godavari",
+    "census_2001_code": 15,
+    "census_2011_code": 546
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 743,
+    "name": "Parvathipuram Manyam",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 744,
+    "name": "Anakapalli",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 745,
+    "name": "Alluri Sitharama Raju",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 746,
+    "name": "Kakinada",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 747,
+    "name": "Konaseema",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 748,
+    "name": "Eluru",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 749,
+    "name": "Ntr",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 750,
+    "name": "Bapatla",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 751,
+    "name": "Palnadu",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 752,
+    "name": "Tirupati",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 753,
+    "name": "Annamayya",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 754,
+    "name": "Sri Sathya Sai",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 28,
+    "lgd_district_code": 755,
+    "name": "Nandyal",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 524,
+    "name": "Bagalkote",
+    "census_2001_code": 2,
+    "census_2011_code": 556
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 525,
+    "name": "Bengaluru Urban",
+    "census_2001_code": 20,
+    "census_2011_code": 572
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 526,
+    "name": "Bengaluru Rural",
+    "census_2001_code": 21,
+    "census_2011_code": 583
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 527,
+    "name": "Belagavi",
+    "census_2001_code": 1,
+    "census_2011_code": 555
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 528,
+    "name": "Ballari",
+    "census_2001_code": 12,
+    "census_2011_code": 565
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 529,
+    "name": "Bidar",
+    "census_2001_code": 5,
+    "census_2011_code": 558
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 530,
+    "name": "Vijayapura",
+    "census_2001_code": 3,
+    "census_2011_code": 557
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 531,
+    "name": "Chamarajanagara",
+    "census_2001_code": 27,
+    "census_2011_code": 578
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 532,
+    "name": "Chikkamagaluru",
+    "census_2001_code": 17,
+    "census_2011_code": 570
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 533,
+    "name": "Chitradurga",
+    "census_2001_code": 13,
+    "census_2011_code": 566
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 534,
+    "name": "Dakshina Kannada",
+    "census_2001_code": 24,
+    "census_2011_code": 575
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 535,
+    "name": "Davangere",
+    "census_2001_code": 14,
+    "census_2011_code": 567
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 536,
+    "name": "Dharwad",
+    "census_2001_code": 9,
+    "census_2011_code": 562
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 537,
+    "name": "Gadag",
+    "census_2001_code": 8,
+    "census_2011_code": 561
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 538,
+    "name": "Kalaburagi",
+    "census_2001_code": 4,
+    "census_2011_code": 579
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 539,
+    "name": "Hassan",
+    "census_2001_code": 23,
+    "census_2011_code": 574
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 540,
+    "name": "Haveri",
+    "census_2001_code": 11,
+    "census_2011_code": 564
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 541,
+    "name": "Kodagu",
+    "census_2001_code": 25,
+    "census_2011_code": 576
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 542,
+    "name": "Kolar",
+    "census_2001_code": 19,
+    "census_2011_code": 581
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 543,
+    "name": "Koppal",
+    "census_2001_code": 7,
+    "census_2011_code": 560
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 544,
+    "name": "Mandya",
+    "census_2001_code": 22,
+    "census_2011_code": 573
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 545,
+    "name": "Mysuru",
+    "census_2001_code": 26,
+    "census_2011_code": 577
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 546,
+    "name": "Raichur",
+    "census_2001_code": 6,
+    "census_2011_code": 559
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 547,
+    "name": "Shivamogga",
+    "census_2001_code": 15,
+    "census_2011_code": 568
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 548,
+    "name": "Tumakuru",
+    "census_2001_code": 18,
+    "census_2011_code": 571
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 549,
+    "name": "Udupi",
+    "census_2001_code": 16,
+    "census_2011_code": 569
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 550,
+    "name": "Uttara Kannada",
+    "census_2001_code": 10,
+    "census_2011_code": 563
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 630,
+    "name": "Chikkaballapura",
+    "census_2001_code": 19,
+    "census_2011_code": 582
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 631,
+    "name": "Ramanagara",
+    "census_2001_code": 21,
+    "census_2011_code": 584
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 635,
+    "name": "Yadgir",
+    "census_2001_code": 4,
+    "census_2011_code": 580
+  },
+  {
+    "lgd_state_code": 29,
+    "lgd_district_code": 738,
+    "name": "Vijayanagar",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 30,
+    "lgd_district_code": 551,
+    "name": "North Goa",
+    "census_2001_code": 1,
+    "census_2011_code": 585
+  },
+  {
+    "lgd_state_code": 30,
+    "lgd_district_code": 552,
+    "name": "South Goa",
+    "census_2001_code": 2,
+    "census_2011_code": 586
+  },
+  {
+    "lgd_state_code": 31,
+    "lgd_district_code": 553,
+    "name": "Lakshadweep District",
+    "census_2001_code": 1,
+    "census_2011_code": 587
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 554,
+    "name": "Alappuzha",
+    "census_2001_code": 11,
+    "census_2011_code": 598
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 555,
+    "name": "Ernakulam",
+    "census_2001_code": 8,
+    "census_2011_code": 595
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 556,
+    "name": "Idukki",
+    "census_2001_code": 9,
+    "census_2011_code": 596
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 557,
+    "name": "Kannur",
+    "census_2001_code": 2,
+    "census_2011_code": 589
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 558,
+    "name": "Kasaragod",
+    "census_2001_code": 1,
+    "census_2011_code": 588
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 559,
+    "name": "Kollam",
+    "census_2001_code": 13,
+    "census_2011_code": 600
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 560,
+    "name": "Kottayam",
+    "census_2001_code": 10,
+    "census_2011_code": 597
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 561,
+    "name": "Kozhikode",
+    "census_2001_code": 4,
+    "census_2011_code": 591
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 562,
+    "name": "Malappuram",
+    "census_2001_code": 5,
+    "census_2011_code": 592
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 563,
+    "name": "Palakkad",
+    "census_2001_code": 6,
+    "census_2011_code": 593
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 564,
+    "name": "Pathanamthitta",
+    "census_2001_code": 12,
+    "census_2011_code": 599
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 565,
+    "name": "Thiruvananthapuram",
+    "census_2001_code": 14,
+    "census_2011_code": 601
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 566,
+    "name": "Thrissur",
+    "census_2001_code": 7,
+    "census_2011_code": 594
+  },
+  {
+    "lgd_state_code": 32,
+    "lgd_district_code": 567,
+    "name": "Wayanad",
+    "census_2001_code": 3,
+    "census_2011_code": 590
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 568,
+    "name": "Chennai",
+    "census_2001_code": 2,
+    "census_2011_code": 603
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 569,
+    "name": "Coimbatore",
+    "census_2001_code": 12,
+    "census_2011_code": 632
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 570,
+    "name": "Cuddalore",
+    "census_2001_code": 18,
+    "census_2011_code": 617
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 571,
+    "name": "Dharmapuri",
+    "census_2001_code": 5,
+    "census_2011_code": 630
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 572,
+    "name": "Dindigul",
+    "census_2001_code": 13,
+    "census_2011_code": 612
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 573,
+    "name": "Erode",
+    "census_2001_code": 10,
+    "census_2011_code": 610
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 574,
+    "name": "Kanchipuram",
+    "census_2001_code": 3,
+    "census_2011_code": 604
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 575,
+    "name": "Kanniyakumari",
+    "census_2001_code": 30,
+    "census_2011_code": 629
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 576,
+    "name": "Karur",
+    "census_2001_code": 14,
+    "census_2011_code": 613
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 577,
+    "name": "Krishnagiri",
+    "census_2001_code": 5,
+    "census_2011_code": 631
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 578,
+    "name": "Madurai",
+    "census_2001_code": 24,
+    "census_2011_code": 623
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 579,
+    "name": "Nagapattinam",
+    "census_2001_code": 19,
+    "census_2011_code": 618
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 580,
+    "name": "Namakkal",
+    "census_2001_code": 9,
+    "census_2011_code": 609
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 581,
+    "name": "Perambalur",
+    "census_2001_code": 16,
+    "census_2011_code": 615
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 582,
+    "name": "Pudukkottai",
+    "census_2001_code": 22,
+    "census_2011_code": 621
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 583,
+    "name": "Ramanathapuram",
+    "census_2001_code": 27,
+    "census_2011_code": 626
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 584,
+    "name": "Salem",
+    "census_2001_code": 8,
+    "census_2011_code": 608
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 585,
+    "name": "Sivaganga",
+    "census_2001_code": 23,
+    "census_2011_code": 622
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 586,
+    "name": "Thanjavur",
+    "census_2001_code": 21,
+    "census_2011_code": 620
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 587,
+    "name": "The Nilgiris",
+    "census_2001_code": 11,
+    "census_2011_code": 611
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 588,
+    "name": "Theni",
+    "census_2001_code": 25,
+    "census_2011_code": 624
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 589,
+    "name": "Thiruvallur",
+    "census_2001_code": 1,
+    "census_2011_code": 602
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 590,
+    "name": "Thiruvarur",
+    "census_2001_code": 20,
+    "census_2011_code": 619
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 591,
+    "name": "Tiruchirappalli",
+    "census_2001_code": 15,
+    "census_2011_code": 614
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 592,
+    "name": "Tirunelveli",
+    "census_2001_code": 29,
+    "census_2011_code": 628
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 593,
+    "name": "Tiruvannamalai",
+    "census_2001_code": 6,
+    "census_2011_code": 606
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 594,
+    "name": "Tuticorin",
+    "census_2001_code": 28,
+    "census_2011_code": 627
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 595,
+    "name": "Vellore",
+    "census_2001_code": 4,
+    "census_2011_code": 605
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 596,
+    "name": "Villupuram",
+    "census_2001_code": 7,
+    "census_2011_code": 607
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 597,
+    "name": "Virudhunagar",
+    "census_2001_code": 26,
+    "census_2011_code": 625
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 610,
+    "name": "Ariyalur",
+    "census_2001_code": 17,
+    "census_2011_code": 616
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 634,
+    "name": "Tiruppur",
+    "census_2001_code": null,
+    "census_2011_code": 633
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 729,
+    "name": "Kallakurichi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 730,
+    "name": "Chengalpattu",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 731,
+    "name": "Ranipet",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 732,
+    "name": "Tirupathur",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 733,
+    "name": "Tenkasi",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 33,
+    "lgd_district_code": 735,
+    "name": "Mayiladuthurai",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 34,
+    "lgd_district_code": 598,
+    "name": "Karaikal",
+    "census_2001_code": 4,
+    "census_2011_code": 637
+  },
+  {
+    "lgd_state_code": 34,
+    "lgd_district_code": 599,
+    "name": "Mahe",
+    "census_2001_code": 3,
+    "census_2011_code": 636
+  },
+  {
+    "lgd_state_code": 34,
+    "lgd_district_code": 600,
+    "name": "Pondicherry",
+    "census_2001_code": 2,
+    "census_2011_code": 635
+  },
+  {
+    "lgd_state_code": 34,
+    "lgd_district_code": 601,
+    "name": "Yanam",
+    "census_2001_code": 1,
+    "census_2011_code": 634
+  },
+  {
+    "lgd_state_code": 35,
+    "lgd_district_code": 602,
+    "name": "South Andamans",
+    "census_2001_code": 1,
+    "census_2011_code": 640
+  },
+  {
+    "lgd_state_code": 35,
+    "lgd_district_code": 603,
+    "name": "Nicobars",
+    "census_2001_code": 2,
+    "census_2011_code": 638
+  },
+  {
+    "lgd_state_code": 35,
+    "lgd_district_code": 632,
+    "name": "North And Middle Andaman",
+    "census_2001_code": null,
+    "census_2011_code": 639
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 501,
+    "name": "Adilabad",
+    "census_2001_code": 1,
+    "census_2011_code": 532
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 507,
+    "name": "Hyderabad",
+    "census_2001_code": 5,
+    "census_2011_code": 536
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 508,
+    "name": "Karimnagar",
+    "census_2001_code": 3,
+    "census_2011_code": 534
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 509,
+    "name": "Khammam",
+    "census_2001_code": 10,
+    "census_2011_code": 541
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 512,
+    "name": "Mahabubnagar",
+    "census_2001_code": 7,
+    "census_2011_code": 538
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 513,
+    "name": "Medak",
+    "census_2001_code": 4,
+    "census_2011_code": 535
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 514,
+    "name": "Nalgonda",
+    "census_2001_code": 8,
+    "census_2011_code": 539
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 516,
+    "name": "Nizamabad",
+    "census_2001_code": 2,
+    "census_2011_code": 533
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 518,
+    "name": "Ranga Reddy",
+    "census_2001_code": 6,
+    "census_2011_code": 537
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 522,
+    "name": "Warangal",
+    "census_2001_code": 9,
+    "census_2011_code": 540
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 680,
+    "name": "Nirmal",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 681,
+    "name": "Jagitial",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 682,
+    "name": "Peddapalli",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 683,
+    "name": "Rajanna Sircilla",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 684,
+    "name": "Mancherial",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 685,
+    "name": "Kamareddy",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 686,
+    "name": "Hanumakonda",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 687,
+    "name": "Jayashankar Bhupalapally",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 688,
+    "name": "Mahabubabad",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 689,
+    "name": "Jangoan",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 690,
+    "name": "Bhadradri Kothagudem",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 691,
+    "name": "Sangareddy",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 692,
+    "name": "Siddipet",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 693,
+    "name": "Wanaparthy",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 694,
+    "name": "Nagarkurnool",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 695,
+    "name": "Jogulamba Gadwal",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 696,
+    "name": "Suryapet",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 697,
+    "name": "Yadadri Bhuvanagiri",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 698,
+    "name": "Vikarabad",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 699,
+    "name": "Kumuram Bheem Asifabad",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 700,
+    "name": "Medchal Malkajgiri",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 720,
+    "name": "Mulugu",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 36,
+    "lgd_district_code": 721,
+    "name": "Narayanpet",
+    "census_2001_code": null,
+    "census_2011_code": 0
+  },
+  {
+    "lgd_state_code": 37,
+    "lgd_district_code": 6,
+    "name": "Kargil",
+    "census_2001_code": 8,
+    "census_2011_code": 4
+  },
+  {
+    "lgd_state_code": 37,
+    "lgd_district_code": 9,
+    "name": "Leh Ladakh",
+    "census_2001_code": 7,
+    "census_2011_code": 3
+  },
+  {
+    "lgd_state_code": 38,
+    "lgd_district_code": 463,
+    "name": "Daman",
+    "census_2001_code": 2,
+    "census_2011_code": 495
+  },
+  {
+    "lgd_state_code": 38,
+    "lgd_district_code": 464,
+    "name": "Diu",
+    "census_2001_code": 1,
+    "census_2011_code": 494
+  },
+  {
+    "lgd_state_code": 38,
+    "lgd_district_code": 465,
+    "name": "Dadra And Nagar Haveli",
+    "census_2001_code": 1,
+    "census_2011_code": 496
+  }
+]
